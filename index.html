@@ -2748,7 +2748,7 @@ Questa azione non può essere annullata.`;
   }
 
   async function init(){
-    _token=localStorage.getItem(TKEY);
+    _token=localStorage.getItem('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');
     if(!_token){document.getElementById('token-setup').classList.add('visible');return;}
     _ok=true;await loadFromGitHub();
   }
